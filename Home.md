@@ -1,7 +1,7 @@
-Welcome to the Technical-Documentation wiki!
+Welcome to the astrong97 Online Portfolio wiki!
 
 # Table of Contents
-1. [My Topic Title](#Topic-1)
+1. [Introduction](#Topic-1)
 2. [My topic subtitle](#Topic-2)
 
 | Information Type | Description |
