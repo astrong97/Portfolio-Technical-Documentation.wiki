@@ -1,31 +1,29 @@
 Welcome to the astrong97 Online Portfolio wiki!
 
+![An image of a blue banner. ](https://github.com/astrong97/Technical-Documentation/blob/main/bluebannerimage.jpg)
+
 # Table of Contents
 1. [Introduction](#1.0-Introduction)
     1. [Purpose](#1.1-Purpose)
 2. [Description](#2.0-Description)
+    1. [Analysis](#2.1-Analysis)
 
-| Information Type | Description |
---- | ---
-| Concept | "What is this?" |
-| Task | "How to do this?" |
-| Reference | "Additional Info" |
+### Revision History
+| Name | Date | Changes | Version |
+--- | --- | --- | ---
+| Alexandra Strong | 11/16/2023 | Initial Access | 1.0 |
 
-![An image of a tree. ](https://github.com/astrong97/Technical-Documentation/blob/main/1.jpg)
-
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
-      </a>
-</div>
-
+### Contact
 [astrongdev@gmail.com](mailto:astrongdev@gmail.com)
 
 ## 1.0 Introduction
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse a magna et sem semper dictum vitae posuere felis. Donec non metus sit amet nulla dictum fermentum. Curabitur sit amet sollicitudin odio. Praesent consectetur dolor ac tortor bibendum euismod. Pellentesque sollicitudin risus vitae velit pellentesque, ac vehicula magna sodales. Mauris eget porttitor leo. Maecenas dictum enim eu enim vehicula pretium. Sed finibus, orci quis posuere accumsan, arcu velit tristique leo, sed blandit nisl purus sodales elit.
 
 ### 1.1 Purpose
-This is the purpose.
+This wiki will:
+1. Identify the requirements for astrong97's online GitHub Portfolio by giving a detailed explanation of the website, the purpose of the portfolio, and how users will interact with the different features within the online portfolio.
+2. Detail the requirements that must be met to deliver a complete and fully functional online portfolio.
 
 ## 2.0 Description
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse a magna et sem semper dictum vitae posuere felis. Donec non metus sit amet nulla dictum fermentum. Curabitur sit amet sollicitudin odio. Praesent consectetur dolor ac tortor bibendum euismod. Pellentesque sollicitudin risus vitae velit pellentesque, ac vehicula magna sodales. Mauris eget porttitor leo. Maecenas dictum enim eu enim vehicula pretium. Sed finibus, orci quis posuere accumsan, arcu velit tristique leo, sed blandit nisl purus sodales elit.
+
+### 2.1 Analysis
+Working professionals often need a portfolio to showcase their work when seeking career opportunities. An online portfolio is a convenient option, due to the ease of following a link to view a body of work online, rather than providing hard copies to multiple parties when seeking career opportunities.
